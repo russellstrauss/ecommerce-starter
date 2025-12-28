@@ -1,0 +1,24 @@
+.related-products {
+	
+	.products {
+		
+		.product {
+			flex: 0 0 calc(25% - 30px);
+			width: calc(25% - 30px);
+			max-width: calc(25% - 30px);
+			min-width: 0;
+			
+			@include tablet-only {
+				flex: 0 0 calc(50% - 30px);
+				width: calc(50% - 30px);
+				max-width: calc(50% - 30px);
+			}
+			
+			@include mobile-only {
+				flex: 0 0 calc(100% - 30px);
+				width: calc(100% - 30px);
+				max-width: calc(100% - 30px);
+			}
+		}
+	}
+}

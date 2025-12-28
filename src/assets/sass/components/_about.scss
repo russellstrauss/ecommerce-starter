@@ -1,0 +1,9 @@
+.about-content {
+	h1 {
+		text-align: center;
+		
+		@include mobile-only {
+			margin-top: 40px;
+		}
+	}
+}
